@@ -1,0 +1,7 @@
+# Local only: prices, trained models and run logs are never uploaded (see docs/research.md on data rights).
+# SEC reports are the exception, because the SEC allows free reuse.
+.venv/
+__pycache__/
+data/*
+!data/filings.jsonl
+runs/
