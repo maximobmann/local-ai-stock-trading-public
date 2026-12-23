@@ -2,7 +2,7 @@
 
 **Master plan** · [Roadmap](docs/roadmap.md) · [Local training](docs/training.md) · [Research and data](docs/research.md) · [Validation and safety](docs/validation.md)
 
-[Latest partial results](docs/overnight-results.md) · [Training guide](docs/overnight.md)
+[Completed training results](docs/overnight-results.md) · [Training guide](docs/overnight.md)
 
 This research snapshot includes the training scripts and public SEC filings. Reproducing the full pipeline requires local price archives, preprocessed passages and model dependencies. Private datasets, checkpoints and Git history are excluded. No model has qualified for live trading.
 
