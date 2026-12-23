@@ -1,14 +1,10 @@
 # Overnight research · night-20261222-232611-96ecbe
 
-**STOPPED** · 8 of 10 trials verified · 2026-12-22T23:29:12-05:00
+**Complete · 10 of 10 jobs verified · December 22, 2026**
 
-Local practice only. No model was deployed. No account was connected.
+The cue-based reader classified 89 of 96 SEC passages correctly. The three DistilBERT runs classified 63 to 66 correctly. The price model earned $197.62 less than equal starting weights in the median simulation. No model was deployed and no account was connected.
 
-The session stopped on request after 3 minutes and 1 second. The second neural trial was interrupted and the third never started. The eight-hour limit was unused beyond that point.
-
-## Run notes
-
-The GPU lock check triggered CPU fallback. The cue classifier scored highest on 2022 passages. Review the provisional labels before drawing conclusions about real filings.
+The session resumed at 11:36:27 p.m. Eastern with eight jobs saved and finished at 11:39:09 p.m. The queue finished before the eight-hour limit. All three neural runs used CPU. All 45 saved files passed local checksum verification.
 
 ## Five-session price model
 
@@ -51,8 +47,17 @@ Training uses 194 SEC passages through 2020. Stop decisions use 2021 only. Macro
 | words | 0.371 | 0.532 | 76/96 | 1/8 | 5/9 |
 | cues | 0.868 | 0.853 | 89/96 | 8/8 | 8/9 |
 | reader-1 | 0.521 | 0.353 | 65/96 | 6/8 | 9/9 |
+| reader-2 | 0.437 | 0.295 | 63/96 | 3/8 | 9/9 |
+| reader-3 | 0.404 | 0.333 | 66/96 | 3/8 | 9/9 |
 
-- reader-1 used CPU, finished 8 epochs and retained epoch 8.
+The cue classifier scored 0.853 macro F1 on the 2022 passages. The median across the three DistilBERT runs was 0.333. All three detected every withdrawal in the targeted set, but two missed five of eight cuts.
 
-The 2022 data was used in previous studies. The 2023–24 filing test stays reserved. These are passage-level classification scores, not return forecasts.
+| DistilBERT run | Epochs completed | Epoch selected using 2021 |
+| --- | ---: | ---: |
+| reader-1 | 8 | 8 |
+| reader-2 | 6 | 4 |
+| reader-3 | 5 | 3 |
 
+Previous studies used the 2022 data. The 2023–24 filing test stays reserved. The reader classifies passages. Its score does not establish whether the classifications improve trading returns.
+
+Review the provisional labels before further training, particularly the distinction between cuts and withdrawals.
